@@ -3,10 +3,10 @@ Welcome to the Test_Lori wiki!
 df=pd.read_csv('tmdb-movies.csv')
 
 ### check for:
-#### 1. DUBLICATES
-`sum(df.duplicated())`             #check for Duplicates  
-`df[df.duplicated(keep=False)]`    #show Duplicates  
-`df.drop_duplicates(inplace=True)` #drop Duplicates in current df 
+#### 1. DUPLICATES<br>
+`sum(df.duplicated())`             #check for Duplicates  output --> amount of Duplicates<br>
+`df[df.duplicated(keep=False)]`    #show Duplicates <br> 
+`df.drop_duplicates(inplace=True)` #drop Duplicates in current df <br>
 
 #### 2. MISSING VALUES
 
@@ -32,6 +32,7 @@ drop Zeros<br>
 
 #### 3. CLEANING
 format<br>
+change type<br>
  `df['budget_adj']=df['budget_adj'].astype('int64')`#change to int64   
 
 check datatype<br>
