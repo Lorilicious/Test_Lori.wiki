@@ -19,7 +19,15 @@ NA / NaN--> <br>
 `df.isna().sum().sum()`#Count NaN values under an entire DataFrame<br>
 `df.loc[[index value]].isna().sum().sum()`#Count NaN values across a single DataFrame row:<br> 
 `dfnan = df[df.isna().any(1)]` #show in dfnan zero values if there is any per row(1) or row(axis=1)<br>
+or `df[df.isnull().any(1)]`#<br>
 Drop Na<br>
 `df.dropna(inplace=True)`<br>
 `dfnan=df.dropna(subset=['column name1','column name 2'])` # drop selected columns<br>
-    
+replace to Na<br>
+Python Pandas replace multiple columns zero to Nan [replace multiple columns zero to Nan](https://stackoverflow.com/questions/45416684/python-pandas-replace-multiple-columns-zero-to-nan)<br>
+`df['age'] = df['age'].replace(0, np.nan)`#replace 0 with NaN<br><br>
+format<br>
+ `df['budget_adj']=df['budget_adj'].astype('int64')`#change to int64   
+
+check datatype<br>
+`type(df['diagnosis'][0])`
