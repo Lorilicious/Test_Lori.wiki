@@ -26,6 +26,9 @@ Drop Na<br>
 replace to Na<br>
 Python Pandas replace multiple columns zero to Nan [replace multiple columns zero to Nan](https://stackoverflow.com/questions/45416684/python-pandas-replace-multiple-columns-zero-to-nan)<br>
 `df['age'] = df['age'].replace(0, np.nan)`#replace 0 with NaN<br><br>
+Zeros<br>
+drop Zeros<br>
+`df = df.drop(df[df.budget_adj == 0].index)` #drop zeros for budget in specific column<br>
 
 #### 3. CLEANING
 format<br>
