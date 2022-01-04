@@ -33,7 +33,17 @@ drop Zeros<br>
 #### 3. CLEANING
 format<br>
 change type<br>
- `df['budget_adj']=df['budget_adj'].astype('int64')`#change to int64   
+ `df['budget_adj']=df['budget_adj'].astype('int64')`#change to int64 <br>  
+
+devide and round in Column<br>
+`df1['budget_adj']=(df1['budget_adj'] / 1000).round(3)`<br>
+
+sort values in a Column<br>
+`df1.sort_values(['budget_adj'],ascending=[True])`<br>
+
+find id with lowest value in column<br>
+`df['Age'].idxmin()`#output--> rowindex<br>
+- check rowindex in : `df.iloc[3,:]` #<br>
 
 check datatype<br>
-`type(df['diagnosis'][0])`
+`type(df['diagnosis'][0])`#further information for an object
