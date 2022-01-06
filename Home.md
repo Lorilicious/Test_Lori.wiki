@@ -1,6 +1,6 @@
 Welcome to the Test_Lori wiki!
 ###  Load your data 
-df=pd.read_csv('tmdb-movies.csv')
+`df=pd.read_csv('tmdb-movies.csv')`
 
 ### check for:
 #### 1. DUPLICATES<br>
